@@ -123,3 +123,4 @@ Yes. Both use the same `Arduino15` data directory by default, so cores and libra
 Arduino CLI is developed and distributed by Arduino. Arduino and the Arduino logo are trademarks of Arduino SA. Windows is a trademark of Microsoft Corporation. Board-specific drivers and third-party cores remain the property of their respective vendors.
 
 <!-- m:cc8ec49280 -->
+
